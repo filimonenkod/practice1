@@ -1,0 +1,74 @@
+
+body {
+    background-color: blanchedalmond;
+}
+
+.wrapper {
+    margin: auto;
+}
+
+.row {
+    display: flex;
+}
+
+.wrapper,
+.row {
+    width: max-content;
+}
+
+.row__item {
+    width: 75px;
+    height: 75px;
+    background-color: rgb(183, 249, 249);
+    padding: 5px;
+}
+
+.row__empty,
+.row__number {
+    width: 20px;
+    display: grid;
+    align-content: center;
+    justify-content: center;
+}
+
+.row__empty,
+.row__letter {
+    height: 20px;
+    text-align: center;
+}
+
+.row:nth-child(odd) .row__item:nth-child(odd),
+.row:nth-child(even) .row__item:nth-child(even) {
+    background-color: #cdc1c1;
+}
+
+.row:nth-child(even) .row__item:nth-child(odd),
+.row:nth-child(odd) .row__item:nth-child(even) {
+    background-color: rgb(105, 87, 42);
+}
+
+.row__empty,
+.row__letter,
+.row__number {
+    font-style: italic;
+    color: beige;
+}
+
+.chess__img {
+    display: flex;
+    max-width: 100%;
+    object-position: 50% 50%;
+}
+
+/* .wrapper .row .row__item.row__letter,
+.wrapper .row .row__item.row__number,
+.wrapper .row .row__item.row__empty
+{
+    background-color: rgb(141, 171, 225);
+} */
+
+.row.row--special:first-child .row__item,
+.row.row--special:last-child .row__item,
+.row:nth-child(n) .row__item.row__number {
+    background-color: rgb(141, 171, 225);
+}
